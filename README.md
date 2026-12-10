@@ -289,7 +289,7 @@ symbols matches, and each symbol is matched on its own, so a pattern can never s
 of them.
 
 Patterns are unanchored and case-insensitive: `--dataset GLBX` finds `GLBX.MDP3`, and
-`--schema OHLCV` finds `ohlcv-1m`. Anchor with `^…$` when you mean exactly.
+`--schema OHLCV` finds `ohlcv-1m`. Anchor with `^...$` when you mean exactly.
 
 They are **true regular expressions**, which is worth remembering in a domain full of
 dotted names: `.` is a wildcard, so `--dataset GLBX.MDP3` would also match `GLBXaMDP3`.
